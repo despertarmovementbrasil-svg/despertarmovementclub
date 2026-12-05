@@ -290,6 +290,13 @@ footer{padding:36px 0;color:var(--mute);font-size:.9rem;text-align:center;border
  .dim-copy p{font-size:.9rem;text-align:left}
 }
 
+
+/* lista de benefícios com bullets de destaque */
+.perks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px;margin-top:42px;padding:12px 0;list-style:none;background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;overflow:visible}
+.perks li{position:relative;display:flex;align-items:flex-start;gap:14px;padding:17px 4px;font-family:var(--sans);font-size:1.02rem;line-height:1.45;color:var(--ink);background:transparent}
+.perks li::before{content:"✦";flex:0 0 22px;width:22px;height:22px;display:grid;place-items:center;margin-top:1px;border:1px solid rgba(233,184,114,.4);border-radius:50%;color:var(--dawn);font-size:.72rem;line-height:1}
+@media(max-width:600px){.perks{grid-template-columns:1fr;gap:0;margin-top:30px;padding:8px 0}.perks li{padding:13px 2px;font-size:.96rem;gap:12px}.perks li::before{flex-basis:21px;width:21px;height:21px}}
+
 </style>
 </head>
 <body>
@@ -410,16 +417,16 @@ footer{padding:36px 0;color:var(--mute);font-size:.9rem;text-align:center;border
     <p class="eyebrow">A experiência de ser membro</p>
     <h2>Conhecimento que inspira. Experiências que colocam a consciência em <em>movimento.</em></h2>
     <p class="lead">A Membership reúne recursos e experiências para acompanhar sua jornada de desenvolvimento humano integral, com constância, comunidade e aplicação prática.</p>
-    <div class="perks">
-      <div>Comunidade exclusiva</div>
-      <div>Quatro lives mensais ao vivo pelo Zoom</div>
-      <div>Jornadas temáticas</div>
-      <div>Materiais exclusivos</div>
-      <div>Biblioteca de conteúdos</div>
-      <div>Áudios Despertar e Minuto Despertar</div>
-      <div>Suporte via WhatsApp</div>
-      <div>Participação na evolução do movimento</div>
-    </div>
+    <ul class="perks" aria-label="Benefícios da Membership">
+      <li>Comunidade exclusiva</li>
+      <li>Quatro lives mensais ao vivo pelo Zoom</li>
+      <li>Jornadas temáticas</li>
+      <li>Materiais exclusivos</li>
+      <li>Biblioteca de conteúdos</li>
+      <li>Áudios Despertar e Minuto Despertar</li>
+      <li>Suporte via WhatsApp</li>
+      <li>Participação na evolução do movimento</li>
+    </ul>
     <div class="schedule"><strong>Encontros ao vivo</strong><span>Quatro lives por mês, às terças-feiras, às 6h, ao vivo pelo Zoom, em ambiente privado.</span></div>
   </div>
 </section>
